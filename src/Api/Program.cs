@@ -23,7 +23,8 @@ if (app.Environment.IsDevelopment())
         options.WithTheme(ScalarTheme.DeepSpace)
             .WithDefaultHttpClient(ScalarTarget.CSharp, ScalarClient.HttpClient)
             .WithOpenApiRoutePattern("/openapi/{documentName}.json")
-            .WithTitle("AWS AppConfig PoC API");
+            .WithTitle("AWS AppConfig PoC API")
+            .ExpandAllTags();
     });
 }
 
