@@ -2,4 +2,8 @@
   <PropertyGroup>
     <UserSecretsId>c1501215-cf5f-4fd9-b950-99c14a1e9d67</UserSecretsId>
   </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Amazon.Extensions.Configuration.SystemsManager" />
+    <PackageReference Include="AWSSDK.SecurityToken" />
+  </ItemGroup>
 </Project>
