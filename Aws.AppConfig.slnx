@@ -1,0 +1,37 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path=".gitignore" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path="global.json" />
+    <File Path="LICENSE" />
+    <File Path="nuget.config" />
+  </Folder>
+  <Folder Name="/iac/">
+    <File Path="iac/main.tf" />
+    <File Path="iac/outputs.tf" />
+    <File Path="iac/terraform.tfvars" />
+    <File Path="iac/variables.tf" />
+  </Folder>
+  <Folder Name="/iac/settings/">
+    <File Path="iac/settings/processing.yml" />
+    <File Path="iac/settings/shared.yml" />
+  </Folder>
+  <Folder Name="/iac/modules/" />
+  <Folder Name="/iac/modules/config/">
+    <File Path="iac/modules/config/main.tf" />
+  </Folder>
+  <Folder Name="/iac/modules/env/">
+    <File Path="iac/modules/env/main.tf" />
+  </Folder>
+  <Folder Name="/iac/modules/iam/">
+    <File Path="iac/modules/iam/main.tf" />
+  </Folder>
+  <Folder Name="/iac/modules/profile/">
+    <File Path="iac/modules/profile/main.tf" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src\Api\Api.csproj" />
+  </Folder>
+</Solution>
