@@ -22,7 +22,18 @@ internal static class ConfigurationEndpoints
                         Timeout = configuration.GetValue<TimeSpan>("Processing:Timeout"),
                         MaximumItems = configuration.GetValue<long>("Processing:MaximumItems"),
                         Regions = configuration.GetSection("Processing:Regions").Get<string[]>()!,
-                    }));
+                    }))
+                .WithName("get-configuration")
+                .WithDisplayName("Get Configuration")
+                .WithSummary("Get Configuration")
+                .WithTags("configuration")
+                .WithDescription(
+                    """
+                    Reads the current AWS AppConfig values directly through IConfiguration.
+                    IConfiguration reflects updated values after the AppConfig provider reloads.
+                    Consumers must access individual values using string keys or bind configuration sections to strongly typed objects.
+                    """
+                );
 
             return builder;
         }
