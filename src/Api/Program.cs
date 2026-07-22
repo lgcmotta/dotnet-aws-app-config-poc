@@ -1,3 +1,4 @@
+using Api.Endpoints;
 using Api.Extensions;
 using Api.Options;
 
@@ -10,5 +11,7 @@ builder.Services.Configure<SharedOptions>(builder.Configuration.GetSection("Shar
 builder.Services.Configure<ProcessingOptions>(builder.Configuration.GetSection("Processing"));
 
 var app = builder.Build();
+
+app.MapGetConfiguration();
 
 await app.RunAsync();
