@@ -13,5 +13,8 @@ builder.Services.Configure<ProcessingOptions>(builder.Configuration.GetSection("
 var app = builder.Build();
 
 app.MapGetConfiguration();
+app.MapGetOptions();
+app.MapGetOptionsSnapshot();
+app.MapGetOptionsMonitor();
 
 await app.RunAsync();
