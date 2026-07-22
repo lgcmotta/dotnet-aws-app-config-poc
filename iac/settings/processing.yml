@@ -1,0 +1,10 @@
+role_prefix: AppConfigProcessing
+content:
+  Processing:
+    EffectiveDate: "2026-07-22"
+    Timeout: "00:10:00"
+    MaximumItems: 5000000000
+    Regions:
+      - us-east-1
+      - sa-east-1
+      - us-west-1

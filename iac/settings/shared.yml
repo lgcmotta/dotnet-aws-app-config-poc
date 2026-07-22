@@ -1,0 +1,6 @@
+role_prefix: AppConfigShared
+content:
+  Shared:
+    MaxRetries: 10
+    WelcomeMessage: "Hello from AWS AppConfig"
+    ReleaseAt: "2026-07-22T12:30:00-03:00"
