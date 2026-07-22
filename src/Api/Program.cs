@@ -1,7 +1,6 @@
 using Api.Endpoints;
 using Api.Extensions;
 using Api.Options;
-
 using Scalar.AspNetCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -11,7 +10,7 @@ builder.Configuration.AddProcessingAwsAppConfig();
 
 builder.Services.Configure<SharedOptions>(builder.Configuration.GetSection("Shared"));
 builder.Services.Configure<ProcessingOptions>(builder.Configuration.GetSection("Processing"));
-builder.Services.AddOpenApi();
+builder.Services.AddOpenApi(options => options.AddOpenApiInfoTransformer());
 
 var app = builder.Build();
 
