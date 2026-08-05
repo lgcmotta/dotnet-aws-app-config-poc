@@ -12,16 +12,16 @@ internal static class ConfigurationEndpoints
                 new ConfigurationResponse(
                     new SharedOptions
                     {
-                        MaxRetries = configuration.GetValue<int>("Shared:MaxRetries"),
-                        WelcomeMessage = configuration["Shared:WelcomeMessage"]!,
-                        ReleaseAt = configuration.GetValue<DateTimeOffset>("Shared:ReleaseAt"),
+                        MaxRetries = configuration.GetValue<int>("MaxRetries"),
+                        WelcomeMessage = configuration["WelcomeMessage"]!,
+                        ReleaseAt = configuration.GetValue<DateTimeOffset>("ReleaseAt"),
                     },
                     new ProcessingOptions
                     {
-                        EffectiveDate = configuration.GetValue<DateOnly>("Processing:EffectiveDate"),
-                        Timeout = configuration.GetValue<TimeSpan>("Processing:Timeout"),
-                        MaximumItems = configuration.GetValue<long>("Processing:MaximumItems"),
-                        Regions = configuration.GetSection("Processing:Regions").Get<string[]>()!,
+                        EffectiveDate = configuration.GetValue<DateOnly>("EffectiveDate"),
+                        Timeout = configuration.GetValue<TimeSpan>("Timeout"),
+                        MaximumItems = configuration.GetValue<long>("MaximumItems"),
+                        Regions = configuration.GetSection("Regions").Get<string[]>()!,
                     }))
                 .WithName("get-configuration")
                 .WithDisplayName("Get Configuration")

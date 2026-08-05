@@ -8,8 +8,8 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Configuration.AddSharedAwsAppConfig();
 builder.Configuration.AddProcessingAwsAppConfig();
 
-builder.Services.Configure<SharedOptions>(builder.Configuration.GetSection("Shared"));
-builder.Services.Configure<ProcessingOptions>(builder.Configuration.GetSection("Processing"));
+builder.Services.Configure<SharedOptions>(builder.Configuration);
+builder.Services.Configure<ProcessingOptions>(builder.Configuration);
 builder.Services.AddOpenApi(options => options.AddOpenApiInfoTransformer());
 
 var app = builder.Build();
